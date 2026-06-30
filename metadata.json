@@ -1,0 +1,6 @@
+{
+  "name": "Aegis Wellbeing",
+  "description": "A lightweight, secure Digital Wellbeing and App Blocker with real-time app usage tracking, interactive 2x2 and 4x1 home screen widgets, and passcode-protected emergency extensions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
